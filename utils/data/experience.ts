@@ -5,7 +5,7 @@ export const experiences = [
     company: "Freelance",
     duration: "(2022 - Present)",
     description: [
-      "Menyelesaikan 62 order freelance dengan rating 5.0, dan 22 klien kembali order ulang.",
+      "Menyelesaikan 62 proyek freelance untuk perusahaan, UMKM, dan yayasan.",
       "Membangun sistem ERP, SaaS, POS, dan aplikasi Android untuk perusahaan, UMKM, dan yayasan.",
       "Berkomunikasi langsung dengan klien untuk memahami kebutuhan bisnis dan menerjemahkannya menjadi solusi berbasis web.",
       "Membangun website yang responsif dan ramah pengguna dengan teknologi terbaru seperti Laravel, React, dan TailwindCSS.",

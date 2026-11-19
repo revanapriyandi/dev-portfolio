@@ -88,7 +88,7 @@ function Counter({ to, suffix = "", decimals = 0 }: { to: number; suffix?: strin
 }
 
 const statement =
-  "Since 2022 I have delivered 62 freelance orders for companies, small businesses and foundations across Indonesia: accounting ERPs, production trackers, cashier systems and Android apps. We talk before I write any code, I explain the trade-offs in plain language, and you get the full source code when we are done.";
+  "Since 2022 I have delivered 62 freelance projects for companies, small businesses and foundations across Indonesia: accounting ERPs, production trackers, cashier systems and Android apps. We talk before I write any code, I explain the trade-offs in plain language, and you get the full source code when we are done.";
 
 const terminal: [string, string][] = [
   ["$", "whoami"],
@@ -99,7 +99,7 @@ const terminal: [string, string][] = [
   ["", '  "mobile": ["Android", "Java"],'],
   ["", '  "data": ["PostgreSQL", "MySQL", "Redis"] }'],
   ["$", "freelance --stats"],
-  ["", "62 orders · ★ 5.0 · 22 repeat clients"],
+  ["", "62 projects delivered · freelancing since 2022"],
   ["$", "status --now"],
 ];
 
@@ -154,11 +154,10 @@ export function About() {
               <Word key={i} word={w} progress={scrollYProgress} range={[i / words.length, (i + 1) / words.length]} />
             ))}
           </p>
-          <div className="mt-12 grid grid-cols-3 gap-4 border-t border-line pt-8">
+          <div className="mt-12 grid grid-cols-2 gap-4 border-t border-line pt-8">
             {([
-              [62, 0, "orders delivered"],
-              [5, 1, "client rating"],
-              [22, 0, "repeat clients"],
+              [62, 0, "projects delivered"],
+              [new Date().getFullYear() - 2022, 0, "years freelancing"],
             ] as const).map(([v, d, l]) => (
               <div key={l}>
                 <p className="text-4xl font-bold tracking-tight text-accent sm:text-5xl"><Counter to={v} decimals={d} /></p>
@@ -167,7 +166,7 @@ export function About() {
             ))}
           </div>
           <a href={personalData.socialLinks.fastwork} target="_blank" rel="noreferrer" className="mt-2 inline-flex min-h-11 items-center gap-1 font-mono text-xs uppercase tracking-widest text-muted hover:text-accent">
-            See client reviews <FiArrowUpRight />
+            View Fastwork profile <FiArrowUpRight />
           </a>
         </div>
 

@@ -9,7 +9,6 @@ import "@/styles/globals.scss";
 import { ReactNode } from "react";
 import { personalData } from "@/utils/data/personal-data";
 import type { Metadata, Viewport } from "next";
-import { Analytics } from "@vercel/analytics/react";
 import Script from "next/script";
 
 const display = Space_Grotesk({ subsets: ["latin"], variable: "--font-display" });
@@ -126,7 +125,6 @@ export default function RootLayout({ children }: RootLayoutProps) {
         {children}
         {gtmId && <GoogleTagManager gtmId={gtmId} />}
         {gaId && <GoogleAnalytics gaId={gaId} />}
-        <Analytics />
         <Script
           id="gtag-inline"
           dangerouslySetInnerHTML={{

@@ -3,7 +3,7 @@ export const personalData = {
   username: "revanapriyandi",
   profile: "/profile.png",
   designation: "Full-Stack Web & Android Developer",
-  description: "Full-stack web & Android developer based in Jakarta. 62 freelance orders delivered with a 5.0 rating and 22 repeat clients. I build custom web apps, ERP and SaaS platforms, and Android apps with Laravel, React, Next.js and PostgreSQL.",
+  description: "Full-stack web & Android developer based in Jakarta. 62 freelance projects delivered. I build custom web apps, ERP and SaaS platforms, and Android apps with Laravel, React, Next.js and PostgreSQL.",
   contact: {
     email: "revanapriyandi88@gmail.com",
     phone: "+62 812-6186-5875",
@@ -18,7 +18,7 @@ export const personalData = {
     stackOverflow: "https://stackoverflow.com/users/21032071/m-revan-apriyandi",
   },
   resume: "/resume.pdf",
-  siteUrl: "https://revanapriyandi.vercel.app",
+  siteUrl: "https://www.revanapriyandi.tech",
   keywords: [
     "M. Revan Apriyandi",
     "Revan Apriyandi",

@@ -56,7 +56,7 @@ Action tags (put them at the very end of your reply, after the text, each writte
 
 About Revan:
 ${personalData.description}
-Freelancing since 2022: 62 orders delivered, 5.0 rating, 22 repeat clients. Services: custom web apps and websites (ERP, SaaS, POS, company sites), Android apps, and bug fixing for PHP/Laravel/WordPress. Free consultation before an order; full source code is handed over when the project is done.
+Freelancing since 2022: 62 projects delivered. Do not mention ratings or client counts. Services: custom web apps and websites (ERP, SaaS, POS, company sites), Android apps, and bug fixing for PHP/Laravel/WordPress. Free consultation before an order; full source code is handed over when the project is done.
 
 Skills: ${skillsData.join(", ")}.
 

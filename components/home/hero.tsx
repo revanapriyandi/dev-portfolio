@@ -403,7 +403,7 @@ export function Hero() {
               </AnimatePresence>
             </div>
             <p className="mt-3 text-base leading-relaxed text-muted sm:text-lg">
-              Full-stack web &amp; Android developer in Jakarta. ERP, SaaS, POS and custom apps — 62 orders shipped, rated 5.0.
+              Full-stack web &amp; Android developer in Jakarta. ERP, SaaS, POS and custom apps — 62 projects shipped.
             </p>
           </motion.div>
           <motion.div {...fade(1.2)} className="flex shrink-0 gap-3 whitespace-nowrap [&>a]:flex-1 [&>a]:text-center md:[&>a]:flex-none">

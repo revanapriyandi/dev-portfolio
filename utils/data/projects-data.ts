@@ -1,6 +1,19 @@
 // Client work is listed under generic names: the brands belong to the clients.
 export const projectsData = [
     {
+        id: 9,
+        slug: 'literary-bookstore',
+        name: 'Literary Bookstore',
+        year: '2026',
+        category: 'WordPress · WooCommerce',
+        description: "Online bookstore for an independent publisher of translated literature: a custom WooCommerce theme with live AJAX catalog filters, instant search suggestions, book pages, shipping rates by postal code and WhatsApp checkout, plus a resellable theme edition with CI releases.",
+        tools: ['WordPress', 'WooCommerce', 'Elementor Pro', 'PHP', 'JavaScript'],
+        role: 'Full Stack Developer',
+        code: '',
+        demo: '',
+        images: ['/projects/literary-bookstore-1.webp', '/projects/literary-bookstore-2.webp'],
+    },
+    {
         id: 1,
         slug: 'accounting-erp',
         name: 'Accounting ERP',
